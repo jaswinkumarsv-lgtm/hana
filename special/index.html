@@ -1,0 +1,1480 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- ==========================================
+         BASIC WEBSITE SETTINGS
+    =========================================== -->
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="theme-color"
+        content="#050505"
+    >
+
+    <title>Happy Birthday Hana ❤️</title>
+
+
+    <!-- ==========================================
+         GOOGLE FONTS
+    =========================================== -->
+
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com"
+    >
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet"
+    >
+
+
+    <!-- ==========================================
+         CSS FILE
+    =========================================== -->
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+</head>
+
+
+<body>
+
+
+<!-- ==============================================
+     LOADING SCREEN
+================================================ -->
+
+<div id="loader">
+
+    <div class="loader-content">
+
+        <div class="loader-heart">
+            ❤️
+        </div>
+
+        <p>
+            Preparing something special...
+        </p>
+
+        <div class="loader-line">
+
+            <span></span>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- ==============================================
+     GLOBAL CINEMATIC BACKGROUND
+================================================ -->
+
+<div class="global-background"></div>
+
+<div class="background-glow glow-one"></div>
+
+<div class="background-glow glow-two"></div>
+
+<div class="background-glow glow-three"></div>
+
+
+<!-- Golden floating particles -->
+
+<div
+    id="particles"
+    class="particles"
+></div>
+
+
+<!-- Fairy lights -->
+
+<div class="fairy-lights">
+
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+
+</div>
+
+
+
+<!-- ==============================================
+     BACKGROUND MUSIC
+================================================ -->
+
+<audio
+    id="bgMusic"
+    loop
+    preload="auto"
+>
+
+    <source
+        src="music/birthday.mp3"
+        type="audio/mpeg"
+    >
+
+</audio>
+
+
+<!-- Music Control -->
+
+<button
+    id="musicControl"
+    class="music-control"
+    aria-label="Toggle background music"
+>
+
+    <span id="musicIcon">
+        ♪
+    </span>
+
+</button>
+
+
+
+<!-- ==============================================
+     MAIN WEBSITE
+================================================ -->
+
+<main id="website">
+
+
+
+<!-- ==============================================
+     PAGE 1
+     PASSWORD / PIN SCREEN
+================================================ -->
+
+<section
+    id="page1"
+    class="page page-one active"
+>
+
+
+    <!-- LEFT IMAGE -->
+
+    <div class="login-image-side">
+
+        <div class="image-frame">
+
+            <img
+                src="images/page1.jpg.jpeg"
+                alt="Happy Birthday Hana"
+                class="page-one-image"
+            >
+
+            <div class="image-dark-overlay"></div>
+
+            <div class="image-golden-border"></div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- RIGHT PIN PANEL -->
+
+    <div class="login-pin-side">
+
+        <div class="pin-card">
+
+
+            <!-- Decorative top star -->
+
+            <div class="decorative-star">
+                ✦
+            </div>
+
+
+            <!-- Welcome heading -->
+
+            <h1 class="welcome-title">
+
+                Welcome
+
+                <span>
+                    Hana ❤️
+                </span>
+
+            </h1>
+
+
+            <p class="unlock-text">
+
+                Enter the secret PIN to unlock
+
+                <strong>
+                    our little story
+                </strong>
+
+            </p>
+
+
+
+            <!-- PIN DOTS -->
+
+            <div
+                id="pinDisplay"
+                class="pin-display"
+            >
+
+                <span class="pin-dot"></span>
+
+                <span class="pin-dot"></span>
+
+                <span class="pin-dot"></span>
+
+                <span class="pin-dot"></span>
+
+            </div>
+
+
+
+            <!-- ERROR MESSAGE -->
+
+            <p
+                id="pinMessage"
+                class="pin-message"
+            ></p>
+
+
+
+            <!-- KEYPAD -->
+
+            <div class="keypad">
+
+                <button
+                    class="key"
+                    data-number="1"
+                >
+                    1
+                </button>
+
+
+                <button
+                    class="key"
+                    data-number="2"
+                >
+                    2
+                </button>
+
+
+                <button
+                    class="key"
+                    data-number="3"
+                >
+                    3
+                </button>
+
+
+                <button
+                    class="key"
+                    data-number="4"
+                >
+                    4
+                </button>
+
+
+                <button
+                    class="key"
+                    data-number="5"
+                >
+                    5
+                </button>
+
+
+                <button
+                    class="key"
+                    data-number="6"
+                >
+                    6
+                </button>
+
+
+                <button
+                    class="key"
+                    data-number="7"
+                >
+                    7
+                </button>
+
+
+                <button
+                    class="key"
+                    data-number="8"
+                >
+                    8
+                </button>
+
+
+                <button
+                    class="key"
+                    data-number="9"
+                >
+                    9
+                </button>
+
+
+                <button
+                    id="clearPin"
+                    class="key special-key"
+                >
+                    C
+                </button>
+
+
+                <button
+                    class="key"
+                    data-number="0"
+                >
+                    0
+                </button>
+
+
+                <button
+                    id="deletePin"
+                    class="key special-key"
+                >
+                    ⌫
+                </button>
+
+            </div>
+
+
+
+            <!-- Hint -->
+
+            <p class="secret-hint">
+
+                ✦ A date worth remembering ✦
+
+            </p>
+
+
+        </div>
+
+    </div>
+
+
+    <!-- Unlock transition -->
+
+    <div
+        id="unlockTransition"
+        class="unlock-transition"
+    >
+
+        <div class="unlock-content">
+
+            <div class="unlock-heart">
+                ❤️
+            </div>
+
+            <h2>
+                Welcome to our story...
+            </h2>
+
+        </div>
+
+    </div>
+
+
+</section>
+
+
+
+
+
+<!-- ==============================================
+     PAGE 2
+     BIRTHDAY CAKE
+================================================ -->
+
+<section
+    id="page2"
+    class="page page-two"
+>
+
+
+    <div class="cake-page-content">
+
+
+        <!-- Heading -->
+
+        <div class="section-heading">
+
+            <span class="small-golden-text">
+                A LITTLE MOMENT FOR YOU
+            </span>
+
+            <h1>
+                Make a Wish
+                <span>❤️</span>
+            </h1>
+
+            <p>
+                Close your eyes, think of something beautiful,
+                and blow out the candles.
+            </p>
+
+        </div>
+
+
+
+        <!-- CAKE AREA -->
+
+        <div class="cake-scene">
+
+
+            <!-- Golden glow -->
+
+            <div class="cake-glow"></div>
+
+
+
+            <!-- Decorative stars -->
+
+            <span class="cake-star star-one">
+                ✦
+            </span>
+
+            <span class="cake-star star-two">
+                ✧
+            </span>
+
+            <span class="cake-star star-three">
+                ✦
+            </span>
+
+
+
+            <!-- CAKE -->
+
+            <div
+                id="birthdayCake"
+                class="birthday-cake"
+            >
+
+
+                <!-- Candles -->
+
+                <div class="candles">
+
+
+                    <div class="candle candle-one">
+
+                        <div class="flame"></div>
+
+                        <div class="smoke"></div>
+
+                    </div>
+
+
+                    <div class="candle candle-two">
+
+                        <div class="flame"></div>
+
+                        <div class="smoke"></div>
+
+                    </div>
+
+
+                    <div class="candle candle-three">
+
+                        <div class="flame"></div>
+
+                        <div class="smoke"></div>
+
+                    </div>
+
+
+                    <div class="candle candle-four">
+
+                        <div class="flame"></div>
+
+                        <div class="smoke"></div>
+
+                    </div>
+
+
+                    <div class="candle candle-five">
+
+                        <div class="flame"></div>
+
+                        <div class="smoke"></div>
+
+                    </div>
+
+
+                </div>
+
+
+
+                <!-- Cake top -->
+
+                <div class="cake-top">
+
+                    <div class="cake-icing"></div>
+
+                </div>
+
+
+
+                <!-- Cake middle -->
+
+                <div class="cake-middle">
+
+                    <span class="cake-decoration">
+                        ✦
+                    </span>
+
+                    <span class="cake-name">
+                           HBDHANA♡
+                    </span>
+
+                    <span class="cake-decoration">
+                        ✦
+                    </span>
+
+                </div>
+
+
+
+                <!-- Cake bottom -->
+
+                <div class="cake-bottom"></div>
+
+
+                <!-- Cake plate -->
+
+                <div class="cake-plate"></div>
+
+
+            </div>
+
+        </div>
+
+
+
+        <!-- Blow Button -->
+
+        <button
+            id="blowButton"
+            class="golden-button blow-button"
+        >
+
+            <span>
+                ♡
+            </span>
+
+            BLOW THE CANDLES
+
+        </button>
+
+
+
+        <p class="blow-hint">
+
+            Tap the button and let the magic happen ✨
+
+        </p>
+
+
+    </div>
+
+
+
+    <!-- ==========================================
+         WISH GRANTED POPUP
+    =========================================== -->
+
+    <div
+        id="wishPopup"
+        class="wish-popup"
+    >
+
+        <div class="wish-popup-card">
+
+
+            <div class="popup-sparkles">
+
+                <span>✦</span>
+
+                <span>✧</span>
+
+                <span>✦</span>
+
+            </div>
+
+
+            <div class="popup-heart">
+
+                ❤️
+
+            </div>
+
+
+            <h2>
+
+                Your Wish Is Granted
+
+            </h2>
+
+
+            <p>
+
+                May every beautiful thing you're wishing for
+                find its way to you.
+
+            </p>
+
+
+            <strong>
+
+                HAPPIEST BIRTHDAY, HANAAAHH 🎂
+
+            </strong>
+
+
+            <button
+                id="continueToMemory"
+                class="golden-button"
+            >
+
+                Continue Our Story →
+
+            </button>
+
+
+        </div>
+
+    </div>
+
+
+</section>
+
+
+
+
+
+<!-- ==============================================
+     PAGE 3
+     MEMORY IMAGE
+================================================ -->
+
+<section
+    id="page3"
+    class="page page-three"
+>
+
+
+    <div class="memory-section">
+
+
+        <!-- Decorative heading -->
+
+        <div class="memory-top-text">
+
+            <span>
+                ✦ A CHAPTER WORTH REMEMBERING ✦
+            </span>
+
+        </div>
+
+
+
+        <!-- Main Memory Image -->
+
+        <div class="memory-image-wrapper">
+
+
+            <div class="memory-frame-glow"></div>
+
+
+            <img
+                src="images/memory.jpg"
+                alt="Our friendship memories"
+                class="memory-main-image"
+            >
+
+
+            <div class="memory-image-shine"></div>
+
+
+        </div>
+
+
+
+        <!-- Caption -->
+
+        <div class="memory-caption">
+
+
+            <p>
+
+                Some memories are too beautiful
+                to stay only in our minds.
+
+            </p>
+
+
+            <h1>
+
+                A Gift For You ❤️
+
+            </h1>
+
+
+            <button
+                id="continueToGift"
+                class="golden-button"
+            >
+
+                Open Your Gift →
+
+            </button>
+
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+
+
+
+
+<!-- ==============================================
+     PAGE 4
+     INTERACTIVE GIFT
+================================================ -->
+
+<section
+    id="page4"
+    class="page page-four"
+>
+
+
+    <div class="gift-page-content">
+
+
+        <!-- Heading -->
+
+        <div class="section-heading gift-heading">
+
+            <span class="small-golden-text">
+
+                SOMETHING SPECIAL IS WAITING
+
+            </span>
+
+
+            <h1>
+
+                A Gift For You
+
+                <span>
+                    ❤️
+                </span>
+
+            </h1>
+
+
+            <p>
+
+                Some gifts aren't wrapped in paper.
+                They're wrapped in memories.
+
+            </p>
+
+
+        </div>
+
+
+
+        <!-- ======================================
+             GIFT BOX
+        ======================================= -->
+
+        <div
+            id="giftBox"
+            class="gift-box"
+        >
+
+
+            <!-- Sparkles around gift -->
+
+            <div class="gift-sparkles">
+
+                <span>✦</span>
+
+                <span>✧</span>
+
+                <span>✦</span>
+
+                <span>✧</span>
+
+            </div>
+
+
+
+            <!-- Gift Lid -->
+
+            <div class="gift-lid">
+
+                <div class="gift-lid-ribbon"></div>
+
+                <div class="gift-bow">
+
+                    <span class="bow-left"></span>
+
+                    <span class="bow-center"></span>
+
+                    <span class="bow-right"></span>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- Gift Body -->
+
+            <div class="gift-body">
+
+                <div class="gift-ribbon-vertical"></div>
+
+            </div>
+
+
+
+            <!-- Gift shadow -->
+
+            <div class="gift-shadow"></div>
+
+
+        </div>
+
+
+
+        <p
+            id="giftInstruction"
+            class="gift-instruction"
+        >
+
+            ✨ Tap the gift to open it ✨
+
+        </p>
+
+
+
+        <!-- ======================================
+             SURPRISE REVEAL
+        ======================================= -->
+
+        <div
+            id="giftReveal"
+            class="gift-reveal"
+        >
+
+
+            <div class="surprise-frame">
+
+
+                <div class="surprise-glow"></div>
+
+
+                <img
+                    src="images/surprise.jpg"
+                    alt="A special surprise for Hana"
+                    class="surprise-image"
+                >
+
+
+                <div class="surprise-shine"></div>
+
+
+            </div>
+
+
+
+            <div class="surprise-message">
+
+
+                <h2>
+
+                    Surprise! ❤️
+
+                </h2>
+
+
+                <p>
+
+                    A little memory,
+                    just to make you smile.
+
+                </p>
+
+
+            </div>
+
+
+        </div>
+
+
+
+        <!-- Bottom continuation -->
+
+        <div
+            id="giftFooter"
+            class="gift-footer"
+        >
+
+
+            <p>
+
+                But wait...
+
+            </p>
+
+
+            <h2>
+
+                I wanna show you one more thing ✨
+
+            </h2>
+
+
+            <button
+                id="continueToCustom"
+                class="golden-button"
+            >
+
+                Show Me →
+
+            </button>
+
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+
+
+
+
+<!-- ==============================================
+     YOUR CUSTOM PAGE
+     
+     You said you already have code for this page.
+     Later, paste your code inside this section.
+================================================ -->
+
+<!-- ==============================================
+     CUSTOM PAGE
+     PERSONAL SEARCH ENGINE
+================================================ -->
+
+<section
+    id="customPage"
+    class="page custom-page search-page"
+>
+
+    <div class="search-engine-container">
+
+        <!-- Small decorative text -->
+
+        <span class="search-small-title">
+            ✦ FIND SOMETHING SPECIAL ✦
+        </span>
+
+
+        <!-- Search Engine Logo -->
+
+        <h1 class="hana-search-logo">
+
+            <span>H</span>
+            <span>a</span>
+            <span>n</span>
+            <span>a</span>
+
+        </h1>
+
+
+        <p class="search-welcome-text">
+            What are you looking for today?
+        </p>
+
+
+        <!-- SEARCH BAR -->
+
+        <div class="search-bar-wrapper">
+
+            <span class="search-icon">
+                🔍
+            </span>
+
+            <input
+                type="text"
+                id="princessSearchInput"
+                placeholder="Search for something special..."
+                autocomplete="off"
+            >
+
+            <button
+                id="princessSearchButton"
+                class="search-submit-button"
+                aria-label="Search"
+            >
+                →
+            </button>
+
+        </div>
+
+
+        <!-- HINT -->
+
+        <p
+            id="searchHint"
+            class="search-hint"
+        >
+            Hint: Try searching for
+            <strong>princess</strong> 👑
+        </p>
+
+
+        <!-- SEARCH MESSAGE -->
+
+        <p
+            id="searchStatus"
+            class="search-status"
+        ></p>
+
+
+        <!-- ======================================
+             IMAGE SEARCH RESULTS
+        ======================================= -->
+
+        <div
+            id="princessResults"
+            class="princess-results"
+        >
+
+            <div class="results-header">
+
+                <div>
+
+                    <span class="results-small-text">
+                        IMAGE RESULTS FOR
+                    </span>
+
+                    <h2>
+                        Princess 👑
+                    </h2>
+
+                </div>
+
+                <span class="results-count">
+                    4 magical results found
+                </span>
+
+            </div>
+
+
+            <!-- IMAGE GRID -->
+
+            <div class="princess-image-grid">
+
+
+                <!-- IMAGE 1 -->
+
+                <div class="princess-image-card">
+
+                    <img
+                        src="images/princess1.jpg"
+                        alt="Princess memory 1"
+                    >
+
+                    <div class="image-card-overlay">
+
+                        <span>
+                            ✦ A Real Princess ✦
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- IMAGE 2 -->
+
+                <div class="princess-image-card">
+
+                    <img
+                        src="images/princess2.jpg"
+                        alt="Princess memory 2"
+                    >
+
+                    <div class="image-card-overlay">
+
+                        <span>
+                            ✦ Pure Magic ✦
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- IMAGE 3 -->
+
+                <div class="princess-image-card">
+
+                    <img
+                        src="images/princess3.jpg"
+                        alt="Princess memory 3"
+                    >
+
+                    <div class="image-card-overlay">
+
+                        <span>
+                            ✦ The Prettiest One ✦
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- IMAGE 4 -->
+
+                <div class="princess-image-card">
+
+                    <img
+                        src="images/princess4.jpg"
+                        alt="Princess memory 4"
+                    >
+
+                    <div class="image-card-overlay">
+
+                        <span>
+                            ✦ One Of One ✦
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+
+            <!-- CUTE MESSAGE AFTER RESULTS -->
+
+            <div class="princess-result-message">
+
+                <span>
+                    👑
+                </span>
+
+                <h2>
+                    Search complete.
+                </h2>
+
+                <p>
+                    Turns out the princess you were
+                    looking for was right here all along. ❤️
+                </p>
+
+            </div>
+
+
+            <!-- CONTINUE BUTTON -->
+
+            <button
+                id="continueToFinal"
+                class="golden-button search-continue-button"
+            >
+                One Last Thing →
+            </button>
+
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+
+<!-- ==============================================
+     FINAL PAGE
+     THANK YOU LETTER
+================================================ -->
+
+<section
+    id="finalPage"
+    class="page final-page"
+>
+
+
+    <!-- Floating decorative elements -->
+
+    <div class="final-decorations">
+
+        <span class="final-star final-star-one">
+            ✦
+        </span>
+
+        <span class="final-star final-star-two">
+            ✧
+        </span>
+
+        <span class="final-star final-star-three">
+            ✦
+        </span>
+
+        <span class="final-star final-star-four">
+            ✧
+        </span>
+
+    </div>
+
+
+
+    <div class="thank-you-container">
+
+
+        <!-- Letter Card -->
+
+        <div class="thank-you-card">
+
+
+            <div class="letter-top-decoration">
+
+                ✦ ❤️ ✦
+
+            </div>
+
+
+
+            <span class="small-golden-text">
+
+                ONE LAST THING...
+
+            </span>
+
+
+
+            <h1>
+
+                Thank You
+
+                <span>
+                    ❤️
+                </span>
+
+            </h1>
+
+
+
+            <!-- Animated letter text -->
+
+            <div
+                id="thankYouText"
+                class="thank-you-text"
+            >
+
+
+                <p class="letter-line">
+
+                    Thank you for every laugh,
+
+                </p>
+
+
+                <p class="letter-line">
+
+                    every silly moment,
+
+                </p>
+
+
+                <p class="letter-line">
+
+                    every memory,
+
+                </p>
+
+
+                <p class="letter-line">
+
+                    and every ordinary day
+                    that became special because you were there.
+
+                </p>
+
+
+                <p class="letter-line special-line">
+
+                    You made my college life more beautiful.
+
+                </p>
+
+
+                <p class="letter-line">
+
+                    I hope this little surprise always reminds you
+                    of how special you truly are.
+
+                </p>
+
+
+            </div>
+
+
+
+            <div class="final-wish">
+
+
+                
+
+
+                <h2>
+
+                    Happiest Birthday, Your Highness 👑😂❤️
+
+                </h2>
+
+
+                <p>
+
+                    May this new chapter be filled
+                    with happiness, dreams and beautiful memories.
+
+                </p>
+
+
+            </div>
+
+
+
+            <!-- Buttons -->
+
+            <div class="final-buttons">
+
+
+                <button
+                    id="replayStory"
+                    class="golden-button"
+                >
+
+                    ↻ Replay Our Story
+
+                </button>
+
+
+                <button
+                    id="finalMusicButton"
+                    class="outline-button"
+                >
+
+                    ♪ Music
+
+                </button>
+
+
+            </div>
+
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+
+
+</main>
+
+
+
+<!-- ==============================================
+     CONFETTI CANVAS
+================================================ -->
+
+<canvas
+    id="confettiCanvas"
+></canvas>
+
+
+
+<!-- ==============================================
+     PAGE TRANSITION OVERLAY
+================================================ -->
+
+<div
+    id="pageTransition"
+    class="page-transition"
+>
+
+    <div class="transition-line"></div>
+
+    <div class="transition-heart">
+
+        ❤️
+
+    </div>
+
+</div>
+
+
+
+<!-- ==============================================
+     JAVASCRIPT
+================================================ -->
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
